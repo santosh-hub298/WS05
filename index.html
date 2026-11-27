@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My first HTML Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        h2 { color: blue; }
+    </style>
+</head>
+
+<body>
+
+<!-- Workshop 4 Task 1: Semantic Elements -->
+<header>
+    <h1 style="text-align: center;">Welcome to my page</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
+            <li><a href="#goals">Goals</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section id="about">
+        <p>
+            Hi! I am a business information technology (BIT) student at laurea.
+        </p>
+
+        <img src="seto.jpeg" width="180" height="200" alt="santosh singh">
+    </section>
+
+    <section id="hobbies">
+        <h2>MY Hobbies</h2>
+        <ol>
+            <li>I like playing cricket</li>
+            <li>i love to Travel different places</li>
+            <li>i enjoy Shopping</li>
+            <li>I enjoy hiking</li>
+        </ol>
+    </section>
+
+    <section id="goals">
+        <h2>My Top 3 Goals This Year</h2>
+        <ol>
+            <li>To visit a new country</li>
+            <li>To improve my communication skills</li>
+            <li>to Learn the basics of technology</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>My Favorite Website</h2>
+        <a href="https://www.laurea.fi" target="_top">Visit laurea</a>
+    </section>
+
+    <section id="courses">
+        <h2>My Ongoing Courses</h2>
+        <table border="1">
+            <tr>
+                <th>Course</th>
+                <th>Topic</th>
+            </tr>
+            <tr>
+                <td>Website Development</td>
+                <td>HTML basics</td>
+            </tr>
+            <tr>
+                <td>Basics of digital services</td>
+                <td>Digital literacy</td>
+            </tr>
+            <tr>
+                <td>Introduction to Finnish language</td>
+                <td>Basic Finnish phrases and grammar</td>
+            </tr>
+            <tr>
+                <td>Project management and communication</td>
+                <td>Project management fundamentals</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+
+            <input type="submit" value="Submit">
+        </form>
+    </section>
+
+    <!-- Workshop 4 Task 2: Grid Layout -->
+    <section>
+        <h2>Grid Layout</h2>
+        <div class="grid-container">
+            <div class="grid-item">1</div>
+            <div class="grid-item">2</div>
+            <div class="grid-item">3</div>
+            <div class="grid-item">4</div>
+            <div class="grid-item">5</div>
+            <div class="grid-item">6</div>
+        </div>
+    </section>
+
+    <!-- Workshop 4 Task 3: Flexbox Layout -->
+    <section>
+        <h2>Flexbox Layout</h2>
+        <div class="flex-container">
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+        </div>
+    </section>
+
+    <!-- Workshop 4 Task 4: Media Queries -->
+    <section>
+        <h2>Responsive Design</h2>
+        <div class="responsive-box">
+            Resize the window to see the effect
+        </div>
+    </section>
+
+    <!-- Workshop 5 Task 1: Responsive Layout -->
+    <section>
+        <h2>Responsive Layout</h2>
+        <div class="responsive-container">
+            <div class="column">Column 1</div>
+            <div class="column">Column 2</div>
+        </div>
+    </section>
+
+    <!-- Workshop 5 Task 2: Responsive Image -->
+    <section>
+        <h2>Responsive Image</h2>
+        <img src="seto.jpeg" alt="Responsive Image" class="responsive-image">
+    </section>
+
+    <!-- Workshop 5 Task 3: Media Queries -->
+    <section>
+        <h2>Media Query Box</h2>
+        <div class="media-query-box">
+            Resize the window to see the effect
+        </div>
+    </section>
+
+    <!-- Workshop 5 Task 4: Responsive Navigation Bar -->
+    <section>
+        <h2>Responsive Navigation Bar</h2>
+        <nav class="responsive-nav">
+            <button class="menu-toggle">☰ Menu</button>
+            <ul class="nav-list">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </section>
+
+</main>
+
+<!-- Workshop 4 Task 1: Footer -->
+<footer>
+    <p>Copyright 2026</p>
+</footer>
+
+</body>
+</html>
